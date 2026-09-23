@@ -166,13 +166,6 @@ I like problems without a copy-paste solution.
 </table>
 
 ---
-# 📡 `ACTIVITY_SIGNAL`
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=12asascoder&theme=tokyo-night&hide_border=true&area=true&radius=12" width="95%" alt="GitHub activity graph"/>
-</p>
-
----
 
 # 🌐 `ESTABLISH_CONNECTION`
 
