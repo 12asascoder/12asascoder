@@ -4,53 +4,65 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/arnav-puggal/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://arnavpfolio.vercel.app">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:arnavpuggal21@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/arnav_puggal/">Instagram</a></p>
 
-Computer science undergraduate at SRMIST, from Delhi. I like taking an idea all the way to working software, and most of mine start with *“wait... what if we actually built this?”*
+## Who I am
 
-## Products
+I’m Arnav, a computer science undergraduate at SRMIST, from Delhi. I like taking an idea all the way to working software, and most of mine start with *“wait... what if we actually built this?”*
+
+- **Building:** native iOS apps at the iOS Development Centre, SRMIST
+- **Leading:** HackerRank Campus Crew, SRMIST, as founder and chairperson
+- **Looking to:** build scalable distributed systems, cloud services and automation
+
+## What I do
+
+- **Full-stack products** — web apps and APIs, from database to interface
+- **AI systems** — agentic workflows, retrieval (RAG) and vision models
+- **iOS apps** — SwiftUI and UIKit, with on-device Core ML
+
+## Selected work
 
 **[Jobyt](https://www.jobyt.in)** — Internships and first jobs, matched for students and recruiters.<br>
 <sub>Next.js, Express, PostgreSQL · team</sub>
 
-<a href="https://www.jobyt.in"><img src="assets/projects/github_demo.gif" width="100%" alt="Jobyt: screen recording"></a>
+<a href="https://www.jobyt.in"><img src="assets/projects/github_demo.webp" width="100%" alt="Jobyt: screen recording"></a>
 <br>
 
 **[RNTBCI Digital Twin](https://rntbci-project.vercel.app)** — A smart home’s devices and energy in one live 3D model.<br>
 <sub>Next.js, Three.js, FastAPI · technical lead</sub>
 
-<a href="https://rntbci-project.vercel.app"><img src="assets/projects/rntbci.gif" width="100%" alt="RNTBCI Digital Twin: screen recording"></a>
+<a href="https://rntbci-project.vercel.app"><img src="assets/projects/rntbci.webp" width="100%" alt="RNTBCI Digital Twin: screen recording"></a>
 <br>
 
 **[SpazorLabs](https://www.spazorlabs.com)** — The AI and product studio where I was Full Stack Developer & Technical Lead.<br>
 <sub>Apr – Sep 2025 · site as it looks today</sub>
 
-<a href="https://www.spazorlabs.com"><img src="assets/projects/spazorlabs.gif" width="100%" alt="SpazorLabs: screen recording"></a>
+<a href="https://www.spazorlabs.com"><img src="assets/projects/spazorlabs.webp" width="100%" alt="SpazorLabs: screen recording"></a>
 <br>
 
 **[ELFSOD 2.0](https://elfsod-dev.vercel.app)** — Find, compare and book billboards and screens across India.<br>
 <sub>Next.js, Prisma, Mapbox · team</sub>
 
-<a href="https://elfsod-dev.vercel.app"><img src="assets/projects/elfsod-dev.gif" width="100%" alt="ELFSOD 2.0: screen recording"></a>
+<a href="https://elfsod-dev.vercel.app"><img src="assets/projects/elfsod-dev.webp" width="100%" alt="ELFSOD 2.0: screen recording"></a>
 <br>
 
 **[ELFSOD 1.0](https://elfsod1-0.vercel.app)** — Track competitors’ ads, then draft your own.<br>
 <sub>React, FastAPI, Celery · team</sub>
 
-<a href="https://elfsod1-0.vercel.app"><img src="assets/projects/elfsod-1-0.gif" width="100%" alt="ELFSOD 1.0: screen recording"></a>
+<a href="https://elfsod1-0.vercel.app"><img src="assets/projects/elfsod-1-0.webp" width="100%" alt="ELFSOD 1.0: screen recording"></a>
 <br>
 
 **[Samvaad](https://samvaad-swart.vercel.app)** — Explanations that adapt to how you learn, and help speaking up.<br>
 <sub>Next.js, Supabase, Azure AI · team</sub>
 
-<a href="https://samvaad-swart.vercel.app"><img src="assets/projects/samvaad.gif" width="100%" alt="Samvaad: screen recording"></a>
+<a href="https://samvaad-swart.vercel.app"><img src="assets/projects/samvaad.webp" width="100%" alt="Samvaad: screen recording"></a>
 <br>
-
-## Engineering
 
 **[Twicewrit](https://github.com/12asascoder/Twicewrit)** — An IT service desk where an AI agent must prove every change.<br>
 <sub>FastAPI, Next.js, PostgreSQL · solo</sub>
 
-<a href="https://github.com/12asascoder/Twicewrit"><img src="assets/projects/twicewrit.gif" width="100%" alt="Twicewrit: screen recording"></a>
+<a href="https://github.com/12asascoder/Twicewrit"><img src="assets/projects/twicewrit.webp" width="100%" alt="Twicewrit: screen recording"></a>
 <br>
+
+## More work
 
 **[Barclays AEGIS](https://github.com/12asascoder/Barclays-AEGIS_V1)** — Tests suspicious activity reports before they are filed.<br>
 <sub>FastAPI, LangChain, ChromaDB · research</sub>
@@ -81,7 +93,7 @@ Computer science undergraduate at SRMIST, from Delhi. I like taking an idea all 
 **Full Stack Developer & Technical Lead**, [SpazorLabs](https://www.spazorlabs.com)<br>
 <sub>Apr – Sep 2025</sub>
 
-## Skills
+## Toolkit
 
 **Languages** — TypeScript, Python, Swift, Java, C++<br>
 **Web** — React, Next.js, Node.js, Express, FastAPI<br>
@@ -89,6 +101,8 @@ Computer science undergraduate at SRMIST, from Delhi. I like taking an idea all 
 **AI** — PyTorch, LangChain, LangGraph, scikit-learn<br>
 **Data and delivery** — PostgreSQL, Redis, Supabase, ChromaDB, Docker<br>
 
-## Activity
+## GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/fig/activity-dark.svg"><img src="assets/fig/activity-light.svg" width="100%" alt="2,493 GitHub contributions in the last year, by week."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/fig/stats-dark.svg"><img src="assets/fig/stats-light.svg" width="100%" alt="2,496 contributions, 4 day streak, 73 longest streak, 79 public repos. Top languages: TypeScript, Python, Swift, JavaScript, Java"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/fig/activity-dark.svg"><img src="assets/fig/activity-light.svg" width="100%" alt="2,496 GitHub contributions in the last year, by week."></picture>
