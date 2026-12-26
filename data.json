@@ -1,5 +1,108 @@
 {
   "name": "Arnav Puggal",
   "city": "Delhi",
-  "layers": ["Interface", "Logic", "Data", "AI", "Security"]
+  "layers": ["Interface", "Logic", "Data", "AI", "Security"],
+  "abstract": [
+    "A software engineering student who builds full-stack, AI and iOS systems,",
+    "wherein every build begins with: \"wait... what if we actually built this?\""
+  ],
+  "process": ["Idea", "Prototype", "Architecture", "Code", "Chaos", "Debug", "Deploy"],
+  "projects": [
+    {
+      "name": "SpazorLabs", "status": "Live", "live": true,
+      "url": "https://www.spazorlabs.com", "link": "spazorlabs.com", "built": "Full Stack Developer & Technical Lead, Apr-Sep 2025",
+      "problem": "Projects stall between a working demo and something a business can depend on.",
+      "stack": ["AI systems", "Web and mobile", "Cloud"],
+      "nodes": {"brief": [1, 0, "Client|brief", "box"], "ai": [0, 1, "AI systems", "box"], "eng": [1, 1, "Product|build", "box"], "cloud": [2, 1, "Cloud and|delivery", "box"], "prod": [1, 2, "Production", "round"]},
+      "edges": ["brief~ai", "brief>eng", "brief~cloud", "ai>prod", "eng>prod", "cloud>prod"]
+    },
+    {
+      "name": "JOBYT", "status": "Live", "live": true,
+      "url": "https://www.jobyt.in", "link": "jobyt.in", "built": "Team build",
+      "problem": "Freshers need first jobs that fit them; recruiters need candidates who fit the job.",
+      "stack": ["Next.js", "Express", "PostgreSQL", "Redis", "Expo"],
+      "nodes": {"ap": [0, 0, "Applicant", "round"], "rec": [2, 0, "Recruiter", "round"], "parse": [0, 1, "Resume|parser", "box"], "job": [2, 1, "Job posts", "box"], "match": [1, 1, "Matching", "gate"], "apply": [1, 2, "Apply", "box"], "iv": [2, 2, "Interview", "box"]},
+      "edges": ["ap>parse", "rec>job", "parse>match", "job>match", "match>apply", "apply>iv"]
+    },
+    {
+      "name": "RNTBCI Digital Twin", "status": "Live demo", "live": true,
+      "url": "https://rntbci-project.vercel.app", "link": "rntbci-project.vercel.app", "built": "Technical Lead, team build",
+      "problem": "Watch, control and replay a smart home's devices and energy in one 3D model.",
+      "stack": ["Next.js", "Three.js", "FastAPI", "PostgreSQL", "Redis", "MQTT"],
+      "nodes": {"ui": [0, 0, "3D twin|in browser", "box"], "api": [1, 0, "FastAPI|hub", "box"], "db": [2, 0, "Postgres", "store"], "sim": [0, 1, "Device|simulator", "box"], "hems": [1, 1, "Energy|manager", "box"], "mqtt": [2, 1, "MQTT|bridge", "box"]},
+      "edges": ["ui=api", "api=db", "api~sim", "api>hems", "api~mqtt"]
+    },
+    {
+      "name": "ELFSOD 2.0", "status": "Dev build", "live": false,
+      "url": "https://elfsod-dev.vercel.app", "link": "elfsod-dev.vercel.app", "built": "Team build",
+      "problem": "Finding, comparing and booking billboards and screens across India.",
+      "stack": ["Next.js", "Express", "Prisma", "PostgreSQL", "Mapbox"],
+      "nodes": {"scr": [0, 0, "Scraped|listings", "box"], "db": [1, 0, "Ad space|database", "store"], "user": [2, 0, "Advertiser", "round"], "map": [2, 1, "Search|and map", "box"], "camp": [1, 1, "Campaign", "box"], "book": [0, 1, "Booking", "round"]},
+      "edges": ["scr>db", "db~map", "user>map", "map>camp", "camp>book"]
+    },
+    {
+      "name": "ELFSOD 1.0", "status": "Deployed", "live": true,
+      "url": "https://elfsod1-0.vercel.app", "link": "elfsod1-0.vercel.app", "built": "Team build",
+      "problem": "Tracking competitors' ads across platforms, then drafting your own.",
+      "stack": ["React", "Flask", "FastAPI", "Celery", "PostgreSQL", "Diffusers"],
+      "nodes": {"g": [0, 0, "Google|ads", "box"], "m": [1, 0, "Meta|ads", "box"], "y": [2, 0, "YouTube|ads", "box"], "task": [1, 1, "Fetch|tasks", "box"], "db": [0, 1, "Metrics", "store"], "dash": [0, 2, "Dashboard", "box"], "gen": [2, 2, "Ad|generator", "box"]},
+      "edges": ["g~task", "m>task", "y~task", "task>db", "db>dash", "dash>gen"]
+    },
+    {
+      "name": "Barclays AEGIS", "status": "Research", "live": false,
+      "url": "https://github.com/12asascoder/Barclays-AEGIS_V1", "link": "github.com/12asascoder", "built": "Research project",
+      "problem": "Suspicious activity reports get filed without testing if they would survive review.",
+      "stack": ["Next.js", "FastAPI", "PostgreSQL", "ChromaDB", "LangChain", "scikit-learn"],
+      "nodes": {"case": [0, 0, "Case data", "store"], "risk": [1, 0, "Risk|engine", "box"], "draft": [2, 0, "Report|draft", "box"], "sim": [2, 1, "Regulator|simulator", "gate"], "ok": [1, 1, "Analyst|approval", "box"], "log": [0, 1, "Audit log", "store"]},
+      "edges": ["case>risk", "risk>draft", "draft>sim", "sim>ok", "ok>log"]
+    },
+    {
+      "name": "Samvaad", "status": "Deployed", "live": true,
+      "url": "https://samvaad-swart.vercel.app", "link": "samvaad-swart.vercel.app", "built": "Team build",
+      "problem": "People take in information differently, and some need help speaking up.",
+      "stack": ["Next.js", "Supabase", "Azure OpenAI", "Azure Speech"],
+      "nodes": {"web": [0, 0, "Browser", "round"], "api": [1, 0, "API|routes", "box"], "db": [2, 0, "Supabase", "store"], "twin": [0, 1, "Cognitive|twin", "box"], "adv": [2, 1, "Advocacy|engine", "box"], "az": [1, 2, "Azure AI", "box"]},
+      "edges": ["web>api", "api>db", "api~twin", "api~adv", "twin~az", "adv~az"]
+    },
+    {
+      "name": "Vanora", "status": "iOS app", "live": false,
+      "url": "https://github.com/12asascoder/Vanora", "link": "github.com/12asascoder", "built": "Team build",
+      "problem": "Knowing what a house plant is and what is wrong with it, on the phone itself.",
+      "stack": ["Swift", "SwiftUI", "Core ML", "Vision", "Create ML"],
+      "nodes": {"cam": [0, 0, "Photo", "round"], "is": [1, 0, "Is it a|plant?", "gate"], "id": [2, 0, "Plant|model", "box"], "dis": [1, 1, "Disease|model", "box"], "plan": [1, 2, "Recovery|plan", "box"], "wx": [0, 2, "Weather", "box"]},
+      "edges": ["cam>is", "is>id", "is>dis", "dis>plan", "wx>plan"]
+    },
+    {
+      "name": "Twicewrit", "status": "Local demo", "live": false,
+      "url": "https://github.com/12asascoder/Twicewrit", "link": "github.com/12asascoder", "built": "Solo build",
+      "problem": "An AI agent that changes IT tickets has to prove every change it makes.",
+      "stack": ["Next.js", "FastAPI", "PostgreSQL", "MCP"],
+      "nodes": {"t": [0, 0, "Ticket", "round"], "ag": [1, 0, "AI agent", "box"], "dry": [2, 0, "Dry run", "box"], "ap": [2, 1, "Policy|approval", "gate"], "wr": [1, 1, "Write", "box"], "or": [0, 1, "Shadow|oracle", "gate"], "led": [0, 2, "Hash|ledger", "store"]},
+      "edges": ["t>ag", "ag>dry", "dry>ap", "ap>wr", "wr>or", "or>led"]
+    },
+    {
+      "name": "SiliconPilot AI", "status": "Private repo", "live": false,
+      "url": "", "link": "Source is private", "built": "Team build",
+      "problem": "Circuit board repairs proposed by a model, applied only when a human approves.",
+      "stack": ["React", "FastAPI", "LangGraph", "ChromaDB", "Ollama"],
+      "nodes": {"b": [0, 0, "Board", "round"], "sim": [1, 0, "Six DC|cases", "box"], "fix": [2, 0, "AutoMix|proposes", "box"], "ok": [2, 1, "You|approve?", "gate"], "rev": [1, 1, "New|revision", "box"], "chk": [0, 1, "Re-check|or undo", "gate"]},
+      "edges": ["b>sim", "sim>fix", "fix>ok", "ok>rev", "rev>chk", "chk~sim"]
+    }
+  ],
+  "parts": {
+    "Languages": ["TypeScript", "Python", "Swift", "Java", "C++"],
+    "Interface": ["React", "Next.js", "Vite", "Tailwind CSS", "Three.js"],
+    "Mobile": ["SwiftUI", "UIKit", "Expo", "React Native"],
+    "Services": ["FastAPI", "Flask", "Node.js", "Express", "Socket.io", "Celery", "MQTT"],
+    "Data": ["PostgreSQL", "Redis", "Prisma", "SQLAlchemy", "Supabase", "ChromaDB"],
+    "AI and ML": ["PyTorch", "Core ML", "Vision", "LangChain", "LangGraph", "scikit-learn", "Ollama", "Azure OpenAI"],
+    "Delivery": ["Docker", "GitHub Actions", "Vercel"]
+  },
+  "filed_by": [
+    ["LinkedIn", "linkedin.com/in/arnav-puggal", "https://www.linkedin.com/in/arnav-puggal/"],
+    ["Email", "arnavpuggal21@gmail.com", "mailto:arnavpuggal21@gmail.com"],
+    ["SpazorLabs", "spazorlabs.com", "https://www.spazorlabs.com"],
+    ["Instagram", "instagram.com/arnav_puggal", "https://www.instagram.com/arnav_puggal/"],
+    ["Portfolio", "arnavpfolio.vercel.app", "https://arnavpfolio.vercel.app"]
+  ]
 }
