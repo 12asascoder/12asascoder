@@ -54,7 +54,7 @@ def process(data, theme):
     steps, teeth, module = data["process"], 16, 10
     r = teeth * module / 2
     tau = 2 * math.pi / teeth
-    centres = [(390 if i % 2 == 0 else 490, 210 + i * math.sqrt((2 * r) ** 2 - 100**2)) for i in range(len(steps))]
+    centres = [(420 if i % 2 == 0 else 520, 210 + i * math.sqrt((2 * r) ** 2 - 100**2)) for i in range(len(steps))]
     phases = [0.0]
     for (ax, ay), (bx, by) in zip(centres, centres[1:]):
         theta = math.atan2(by - ay, bx - ax)
@@ -78,7 +78,7 @@ def process(data, theme):
         anchor = "end" if left else "start"
         tx = x + side * (r + 34)
         body.append(text(f"{(i + 1) * 10}", tx, y - 34, 24, t, anchor=anchor))
-        body.append(text(name, tx, y, 26, t + 0.2, 3, cls=live, anchor=anchor))
+        body.append(text(name, tx, y, 24, t + 0.2, 3, cls=live, anchor=anchor))
         body.append(line(f"M{x + side * (r + 26)} {y - 6:.1f}H{x + side * 62}", t + 0.3, 0.3, 1.4))
         if i == jam:
             body.append(f'<g class="jam">{text("JAM!", tx, y + 38, 40, w=5, cls="live", anchor=anchor)}</g>')
@@ -137,6 +137,14 @@ def edge(nodes, spec):
     else:
         pts = [(ax, ay + sy * NH / 2), (ax, by), (bx - sx * NW / 2, by)]
 
+    for name, (c, r, *_) in nodes.items():
+        if name in (a, b):
+            continue
+        cx, cy = COLS[c], r * ROW
+        for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
+            hit = min(x1, x2) < cx + NW / 2 and max(x1, x2) > cx - NW / 2 and min(y1, y2) < cy + NH / 2 and max(y1, y2) > cy - NH / 2
+            assert not hit, f"edge {spec!r} crosses node {name!r}; move a node or change the edge"
+
     def head(tip, frm):
         k = math.atan2(tip[1] - frm[1], tip[0] - frm[0])
         wing = lambda s: (tip[0] - 13 * math.cos(k + s), tip[1] - 13 * math.sin(k + s))
@@ -147,7 +155,7 @@ def edge(nodes, spec):
 
 
 def plate(number, p, theme):
-    body = [text(p["name"], 52, 122, 40, 0.3, 4.6), stamp(p["status"], W - 52, 48, p["live"], 2.2)]
+    body = [text(p["name"], 52, 122, 40, 0.3, 4.6), stamp(p["status"], W - 52, 38, p["live"], 2.2)]
     y = 194
     for i, row in enumerate(wrap(p["problem"], 26, W - 104)):
         body.append(text(row, 52, y, 26, 0.5 + i * 0.2))
@@ -177,18 +185,18 @@ def plate(number, p, theme):
 def parts(number, data, theme):
     body = [text("PARTS LIST", W - 52, 60, 30, 0.2, anchor="end")]
     y = 126
-    body.append(text("ITEM", 46, y, 24, 0.4, 3) + text("USE", 146, y, 24, 0.4, 3) + text("PARTS", 370, y, 24, 0.4, 3))
+    body.append(text("ITEM", 48, y, 24, 0.4, 3) + text("USE", 160, y, 24, 0.4, 3) + text("PARTS", 384, y, 24, 0.4, 3))
     y += 44
     for i, (group, items) in enumerate(data["parts"].items()):
         t = 0.6 + i * 0.2
         body.append(line(f"M20 {y}H{W - 20}", t, 0.5, 1.6))
         y += 22
-        body.append(text(str(i + 1), 66, y, 24, t) + text(group, 146, y, 24, t, 3))
-        for row in wrap(", ".join(items), 24, W - 400):
-            body.append(text(row, 370, y, 24, t + 0.1))
+        body.append(text(str(i + 1), 72, y, 24, t) + text(group, 160, y, 24, t, 3))
+        for row in wrap(", ".join(items), 24, W - 414):
+            body.append(text(row, 384, y, 24, t + 0.1))
             y += 38
         y += 8
-    body.append(line(f"M130 112V{y}M352 112V{y}", 0.5, 1.5, 1.6))
+    body.append(line(f"M142 112V{y}M366 112V{y}", 0.5, 1.5, 1.6))
     body.append(line(f"M20 {y}H{W - 20}", 2.2, 0.5, 1.6))
     label = "Parts list by use. " + " ".join(f"{g}: {', '.join(v)}." for g, v in data["parts"].items())
     return sheet(theme, W, y + 44, f"FIG. {number}", label, "".join(body))
@@ -220,19 +228,19 @@ def history(number, days, theme):
             body.append(text(d.strftime("%b"), x, mid + 146, 24, 1.2))
     body.append(line(f"M{right} {mid - 14}l14 14-14 14", 3.6, 0.3, 3, cls="live"))
     last = datetime.date.fromisoformat(days[-1][0]).strftime("%d %b %Y")
-    body.append(text(f"Last reading: {last}", 52, 530, 24, 1.4))
-    body.append(text(f"Peak day: {peak}", W - 52, 530, 24, 1.6, anchor="end"))
+    body.append(text(f"Last reading: {last}", 52, 524, 24, 1.4))
+    body.append(text(f"Peak day: {peak}", 52, 562, 24, 1.6))
     label = f"Revision history: GitHub contributions over 52 weeks drawn as a seismograph trace, {total} in total up to {last}."
-    return sheet(theme, W, 600, f"FIG. {number}", label, "".join(body))
+    return sheet(theme, W, 630, f"FIG. {number}", label, "".join(body))
 
 
 def filed_by(name, shown, first, theme):
     """One strip per link, because each needs its own <a> in the README."""
-    h = 150 if first else 108
+    h = 184 if first else 142
     top = 76 if first else 26
     body = text("END. FILED BY", 52, 30, 26, 0.2, 3) if first else ""
-    body += text(name, 52, top + 16, 28, 0.3, 3.4) + text(shown, 340, top + 18, 24, 0.5)
-    body += line(f"M{W - 76} {top + 30}h28m-12-12l12 12-12 12", 0.8, 0.4, 3, cls="live")
+    body += text(name, 52, top + 12, 30, 0.3, 3.6) + text(shown, 52, top + 62, 26, 0.5)
+    body += line(f"M{W - 84} {top + 48}h28m-12-12l12 12-12 12", 0.8, 0.4, 3, cls="live")
     body += line(f"M20 {top - 8}H{W - 20}", 0.1, w=1.6)
     css = f"""
     svg{{--paper:{theme['paper']};--ink:{theme['ink']};--live:{theme['live']}}}
