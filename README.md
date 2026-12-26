@@ -6,17 +6,17 @@
 
 <img src="assets/profile/selected-work.svg" width="100%" alt="Selected work">
 
-<p align="center"><img src="assets/profile/twicewrit.svg" width="405" alt="Twicewrit — An agent changes a ticket. The team can inspect what changed and why."> <a href="https://rntbci-project.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/rntbci-digital-twin-still.svg"><img src="assets/profile/rntbci-digital-twin.svg" width="405" alt="RNTBCI Digital Twin — See devices and energy use together in a live 3D model of the house."></picture></a></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/twicewrit-still.svg"><img src="assets/profile/twicewrit.svg" width="405" alt="Twicewrit — An agent changes a ticket. The team can inspect what changed and why."></picture> <a href="https://rntbci-project.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/rntbci-digital-twin-still.svg"><img src="assets/profile/rntbci-digital-twin.svg" width="405" alt="RNTBCI Digital Twin — See devices and energy use together in a live 3D model of the house."></picture></a></p>
 
-<p align="center"><a href="https://github.com/12asascoder/Vanora"><img src="assets/profile/vanora.svg" width="405" alt="Vanora — Point an iPhone at a leaf to identify the plant and look for signs of disease."></a> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/siliconpilot-ai-still.svg"><img src="assets/profile/siliconpilot-ai.svg" width="405" alt="SiliconPilot AI — The model suggests a board repair. An engineer decides whether to apply it."></picture></p>
+<p align="center"><a href="https://github.com/12asascoder/Vanora"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/vanora-still.svg"><img src="assets/profile/vanora.svg" width="405" alt="Vanora — Point an iPhone at a leaf to identify the plant and look for signs of disease."></picture></a> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/siliconpilot-ai-still.svg"><img src="assets/profile/siliconpilot-ai.svg" width="405" alt="SiliconPilot AI — The model suggests a board repair. An engineer decides whether to apply it."></picture></p>
 
-<p align="center"><img src="assets/profile/barclays-aegis.svg" width="405" alt="Barclays AEGIS — Check a suspicious activity report before it reaches the filing stage."> <a href="https://samvaad-swart.vercel.app"><img src="assets/profile/samvaad.svg" width="405" alt="Samvaad — Explore the same idea through different explanations and practise speaking up."></a></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/barclays-aegis-still.svg"><img src="assets/profile/barclays-aegis.svg" width="405" alt="Barclays AEGIS — Check a suspicious activity report before it reaches the filing stage."></picture> <a href="https://samvaad-swart.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/samvaad-still.svg"><img src="assets/profile/samvaad.svg" width="405" alt="Samvaad — Explore the same idea through different explanations and practise speaking up."></picture></a></p>
 
-<p align="center"><img src="assets/profile/mortality-signals.svg" width="405" alt="Mortality Signals — Explore patterns in mortality data with interactive dashboards."> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/anurja-still.svg"><img src="assets/profile/anurja.svg" width="405" alt="Anurja — Track workouts and health data across iPhone and Apple Watch."></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/mortality-signals-still.svg"><img src="assets/profile/mortality-signals.svg" width="405" alt="Mortality Signals — Explore patterns in mortality data with interactive dashboards."></picture> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/anurja-still.svg"><img src="assets/profile/anurja.svg" width="405" alt="Anurja — Track workouts and health data across iPhone and Apple Watch."></picture></p>
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/mend-still.svg"><img src="assets/profile/mend.svg" width="405" alt="Mend — Scan a device, look up known faults and follow animated steps to fix it."></picture> <img src="assets/profile/next-step.svg" width="405" alt="Next Step — Practise maths on an iPad slate that checks each step and offers hints when you’re stuck."></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/mend-still.svg"><img src="assets/profile/mend.svg" width="405" alt="Mend — Scan a device, look up known faults and follow animated steps to fix it."></picture> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/next-step-still.svg"><img src="assets/profile/next-step.svg" width="405" alt="Next Step — Practise maths on an iPad slate that checks each step and offers hints when you’re stuck."></picture></p>
 
-<p align="center"><img src="assets/profile/jobyt.svg" width="405" alt="Jobyt — Find internships and entry-level roles that match your skills, then connect with recruiters."> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/flowsight-still.svg"><img src="assets/profile/flowsight.svg" width="405" alt="FlowSight — Uses pressure readings to suggest a next step for a clinician to review."></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/jobyt-still.svg"><img src="assets/profile/jobyt.svg" width="405" alt="Jobyt — Find internships and entry-level roles that match your skills, then connect with recruiters."></picture> <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/flowsight-still.svg"><img src="assets/profile/flowsight.svg" width="405" alt="FlowSight — Uses pressure readings to suggest a next step for a clinician to review."></picture></p>
 
 <details>
 <summary><b>Project table</b> · All 14 projects</summary>
@@ -131,7 +131,7 @@ uroflowmetry and suggests a next step for a clinician to review.</td>
 repositories →</a></p>
 </details>
 
-<img src="assets/profile/toolkit.svg" width="100%" alt="Toolkit grouped by languages, web, backend, data, AI and iOS.">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/toolkit-still.svg"><img src="assets/profile/toolkit.svg" width="100%" alt="Toolkit grouped by languages, web, backend, data, AI and iOS."></picture>
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/places-still.svg"><img src="assets/profile/places.svg" width="100%" alt="Delhi — I grew up here and studied at BGS International Public School. Gurugram — I worked here as an apprentice. Chennai — SRMIST · iOS Development Centre · Centre of Excellence for Agentic Twins · RNTBCI · Infosys Bengaluru — Apple · HackerRank HQ for the Innovator Awards"></picture>
 
@@ -142,7 +142,7 @@ repositories →</a></p>
 
 <img src="assets/profile/how-i-work.svg" width="100%" alt="How I work — evidence for changes, human approval and on-device inference.">
 
-<p><a href="mailto:arnavpuggal21@gmail.com"><img src="assets/profile/get-in-touch.svg" width="100%" alt="Get in touch — arnavpuggal21@gmail.com"></a></p>
+<p><a href="mailto:arnavpuggal21@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/get-in-touch-still.svg"><img src="assets/profile/get-in-touch.svg" width="100%" alt="Get in touch — arnavpuggal21@gmail.com"></picture></a></p>
 <details>
 <summary>Plain-text profile and GitHub activity</summary>
 
